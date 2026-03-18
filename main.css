@@ -1,0 +1,41 @@
+.container {
+    /* border: 1px solid red; */
+    /* max-width: 1200px; */
+    margin: 5px auto;
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    width: 50%;
+    min-width: 600px;
+}
+
+.box{
+    /* display: inline-block; */
+    width: 200px;
+    height: 200px;
+    border: 1px solid green;
+    background-color: lightblue;
+    transition: all 0.4s;
+}
+
+.box-2{
+    width: 49%;
+    background-color: lightcoral;
+}
+.box-3{
+    width: 32%;
+    background-color: lightgreen;
+}
+.box-1{
+    width: 99%;
+    background-color: lightpink;
+}
+
+.box:hover{
+    background-color: blue;
+    text-align: center;
+    font-size: weight;
+}
+.box:active{
+transition: all 1s;
+}
